@@ -96,23 +96,52 @@ section h3 {
   font-size: 13px;
 }
 
-/* Bulleted list prettier */
+/* Participants list: hide default bullets and layout items cleanly */
 .participants-list {
-  list-style-type: disc;
-  padding-left: 20px;
+  list-style: none;
+  padding-left: 0;
   margin: 0;
   max-height: 120px;
   overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 6px 8px;
-  margin-bottom: 6px;
+  margin: 0;
   background: linear-gradient(90deg, #ffffff, #fbfbff);
-  border-radius: 4px;
-  border: 1px solid #f0f0ff;
+  border-radius: 6px;
+  border: 1px solid #eef2ff;
   font-size: 14px;
   color: #222;
+}
+
+.participant-email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.participant-delete {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 18px;
+  line-height: 1;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.12s ease;
+}
+
+.participant-delete:hover {
+  background-color: rgba(198, 40, 40, 0.08);
 }
 
 /* Placeholder when no participants */
