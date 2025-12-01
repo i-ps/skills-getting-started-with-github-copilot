@@ -74,6 +74,84 @@ section h3 {
   margin-bottom: 8px;
 }
 
+/* Participants section styling */
+.participants {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #eee;
+}
+
+.participants h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.participant-count {
+  color: #666;
+  font-weight: normal;
+  font-size: 13px;
+}
+
+/* Participants list: hide default bullets and layout items cleanly */
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  max-height: 120px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  margin: 0;
+  background: linear-gradient(90deg, #ffffff, #fbfbff);
+  border-radius: 6px;
+  border: 1px solid #eef2ff;
+  font-size: 14px;
+  color: #222;
+}
+
+.participant-email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.participant-delete {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 18px;
+  line-height: 1;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.12s ease;
+}
+
+.participant-delete:hover {
+  background-color: rgba(198, 40, 40, 0.08);
+}
+
+/* Placeholder when no participants */
+.no-participants {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+  padding-left: 4px;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
